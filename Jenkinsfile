@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    IMAGE = "YOUR_DOCKERHUB_USERNAME/devops-demo:${BUILD_NUMBER}"
+    IMAGE = "shris28/devops-demo:${BUILD_NUMBER}"
     KUBECONFIG = "/var/lib/jenkins/.kube/config"
   }
   stages {
